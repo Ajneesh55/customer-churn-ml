@@ -1,0 +1,21 @@
+Dataset: IBM Telco Customer Churn (7043 rows, churn 26.5%)
+
+Logistic Regression: accuracy=0.806  ROC-AUC=0.842
+Random Forest: accuracy=0.779  ROC-AUC=0.817
+Gradient Boosting: accuracy=0.806  ROC-AUC=0.843
+
+Best model: Gradient Boosting (ROC-AUC 0.843)
+
+Classification report (best model):
+              precision    recall  f1-score   support
+
+      Stayed       0.84      0.91      0.87      1035
+     Churned       0.67      0.52      0.59       374
+
+    accuracy                           0.81      1409
+   macro avg       0.76      0.72      0.73      1409
+weighted avg       0.80      0.81      0.80      1409
+
+Confusion matrix [[TN, FP], [FN, TP]]:
+[[940  95]
+ [178 196]]
